@@ -1,0 +1,13 @@
+use_frameworks!
+
+platform :ios, '10.0'
+
+target 'AsyncSerialQueue_Example' do
+  pod 'AsyncSerialQueue', :path => '../'
+
+  target 'AsyncSerialQueue_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end

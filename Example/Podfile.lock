@@ -1,0 +1,16 @@
+PODS:
+  - AsyncSerialQueue (0.1.0)
+
+DEPENDENCIES:
+  - AsyncSerialQueue (from `../`)
+
+EXTERNAL SOURCES:
+  AsyncSerialQueue:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  AsyncSerialQueue: ecb72430ad83059036de0fb63c554aafce396eb7
+
+PODFILE CHECKSUM: ce431eb528bb03910d752ff7adaa0691076f4799
+
+COCOAPODS: 1.16.2
